@@ -607,7 +607,7 @@
                 "id": 222598934,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T21:46:47Z",
+                "last_commit": "2026-11-30T22:44:04Z",
                 "open_issues": 1,
                 "owner": "eschultze",
                 "repo": "phishstats-api-network",
@@ -1416,7 +1416,7 @@
                 "open_issues": 1,
                 "owner": "s0md3v",
                 "repo": "Smap",
-                "stars": 3319,
+                "stars": 3320,
                 "topics": [
                   "network-scanner",
                   "network-security",
@@ -1764,7 +1764,7 @@
                 "open_issues": 4,
                 "owner": "christophetd",
                 "repo": "censys-subdomain-finder",
-                "stars": 855,
+                "stars": 856,
                 "topics": [
                   "bugbounty",
                   "certificate-transparency-logs",
@@ -3385,7 +3385,7 @@
                 "open_issues": 7,
                 "owner": "PaulSec",
                 "repo": "Shodan.io-mobile-app",
-                "stars": 245,
+                "stars": 246,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:43:53.077Z"
@@ -3680,7 +3680,7 @@
                 "open_issues": 5,
                 "owner": "G3et",
                 "repo": "Search_Viewer",
-                "stars": 789,
+                "stars": 790,
                 "topics": [
                   "censys",
                   "fofa",
@@ -3742,7 +3742,7 @@
                 "open_issues": 64,
                 "owner": "achillean",
                 "repo": "shodan-python",
-                "stars": 3530,
+                "stars": 3534,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:43:53.077Z"
@@ -3784,7 +3784,7 @@
                 "open_issues": 1,
                 "owner": "random-robbie",
                 "repo": "My-Shodan-Scripts",
-                "stars": 1163,
+                "stars": 1164,
                 "topics": [
                   "shodan",
                   "shodan-scripts"
@@ -3808,7 +3808,7 @@
                 "open_issues": 6,
                 "owner": "Cl0udG0d",
                 "repo": "Fofa-hack",
-                "stars": 881,
+                "stars": 880,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:43:53.077Z"
@@ -4000,7 +4000,7 @@
                 "open_issues": 3,
                 "owner": "censys",
                 "repo": "censys-python",
-                "stars": 470,
+                "stars": 471,
                 "topics": [
                   "api",
                   "attack-surface-management",
@@ -4618,7 +4618,7 @@
                 "open_issues": 2,
                 "owner": "shubhamrooter",
                 "repo": "ShodanSpider",
-                "stars": 219,
+                "stars": 221,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:43:53.077Z"
@@ -4639,7 +4639,7 @@
                 "open_issues": 0,
                 "owner": "netlas-io",
                 "repo": "netlas-scripts",
-                "stars": 52,
+                "stars": 53,
                 "topics": [
                   "netlas",
                   "osint",
@@ -4945,7 +4945,7 @@
                 "open_issues": 3,
                 "owner": "xiecat",
                 "repo": "fofax",
-                "stars": 842,
+                "stars": 843,
                 "topics": [
                   "fofa",
                   "fofa-cli",
@@ -5998,7 +5998,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T17:28:52.652Z",
+    "last_updated": "2026-12-02T00:29:04.693Z",
     "original_repository_info": {
       "archived": false,
       "description": "This repository contains tutorials and tools for working with IP search engines. Search engines that search all devices connected to the Internet and collect a lot of different information about them (open ports, protocols used for data transfer, Whois information etc)).",
